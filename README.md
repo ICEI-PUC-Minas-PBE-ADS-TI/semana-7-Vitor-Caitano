@@ -4,12 +4,14 @@ Nesta atividade, você dará os primeiros passos com JavaScript, explorando na p
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Vítor Caitano de Morais
+- Matrícula: 926182
 
 ## Print do console do navegador
 
 <<  COLOQUE A IMAGEM AQUI >>
+![Print do console](<Print Console Desktop.png>)
 
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo responsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
+![Print do console no mobile](<Print Console Mobile.png>)
